@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>教甄教育心理學｜單張教學圖卡作品集</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;900&family=Noto+Serif+TC:wght@700;900&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --bg-desk: #ede9e0;
+      --bg-paper: #fdfbf7;
+      --bg-card: #ffffff;
+      --border-soft: #e4ddd0;
+      --ink-primary: #2a312d;
+      --ink-secondary: #58635c;
+      --ink-muted: #7f8a83;
+      --sage-deep: #366252;
+      --sage-mid: #4e806e;
+      --sage-tint: #eef5f1;
+      --sage-badge: #dfede6;
+      --sage-border: #bdd6c9;
+      --warm-deep: #bc5a2c;
+      --warm-mid: #d67647;
+      --warm-tint: #fdf2ec;
+      --warm-badge: #fae3d5;
+      --warm-border: #efc4ac;
+      --honey-deep: #785517;
+      --honey-tint: #faf3e1;
+      --honey-border: #e9d6a9;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      background: var(--bg-desk);
+      color: var(--ink-primary);
+      line-height: 1.6;
+      padding: 28px 18px 64px;
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 26px;
+    }
+
+    /* Hero */
+    .hero {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-soft);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 10px 28px rgba(42, 49, 45, 0.08);
+      position: relative;
+    }
+
+    .hero::before {
+      content: "";
+      display: block;
+      height: 5px;
+      background: linear-gradient(90deg, var(--sage-deep) 0 50%, var(--warm-deep) 50% 100%);
+    }
+
+    .hero-inner {
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 24px;
+      padding: 26px 28px;
+      align-items: center;
+    }
+
+    .pill-row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+    .pill {
+      font-size: 12px; font-weight: 700; padding: 3px 11px; border-radius: 999px;
+      background: var(--sage-badge); color: var(--sage-deep);
+    }
+    .pill.warm { background: var(--warm-badge); color: var(--warm-deep); }
+
+    h1 {
+      font-family: "Noto Serif TC", serif;
+      font-size: 30px;
+      font-weight: 900;
+      line-height: 1.25;
+      margin-bottom: 10px;
+    }
+
+    .hero-desc {
+      font-size: 14px;
+      color: var(--ink-secondary);
+      margin-bottom: 16px;
+    }
+
+    .hero-links { display: flex; flex-wrap: wrap; gap: 8px; }
+
+    .btn {
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border-soft);
+      background: #ffffff;
+      color: var(--ink-primary);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.15s ease;
+    }
+    .btn:hover { border-color: var(--sage-mid); color: var(--sage-deep); background: var(--sage-tint); }
+    .btn.primary { background: var(--sage-deep); color: #ffffff; border-color: var(--sage-deep); }
+    .btn.primary:hover { background: #294c3f; color: #ffffff; }
+    .btn.warm { background: var(--warm-tint); color: var(--warm-deep); border-color: var(--warm-border); }
+    .btn.warm:hover { background: var(--warm-deep); color: #ffffff; }
+
+    .cover-preview {
+      display: block;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1.5px solid var(--border-soft);
+      background: #faf6ee;
+      transition: transform 0.2s ease;
+    }
+    .cover-preview:hover { transform: translateY(-2px); }
+    .cover-preview img { width: 100%; height: auto; display: block; }
+
+    /* Section */
+    .sec-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      padding: 0 4px;
+    }
+    .sec-head h2 {
+      font-family: "Noto Serif TC", serif;
+      font-size: 21px;
+      font-weight: 900;
+    }
+    .sec-head span { font-size: 13px; color: var(--ink-secondary); }
+
+    /* Study cards grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .study-card {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-soft);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 6px 18px rgba(42, 49, 45, 0.06);
+    }
+
+    .thumb-wrap {
+      aspect-ratio: 210 / 297;
+      background: #faf6ee;
+      border-bottom: 1px solid var(--border-soft);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.25s ease;
+    }
+    .thumb-wrap:hover img { transform: scale(1.02); }
+
+    .thumb-placeholder {
+      padding: 24px;
+      text-align: center;
+      color: var(--ink-secondary);
+      font-size: 13.5px;
+    }
+    .thumb-placeholder strong {
+      display: block;
+      font-size: 16px;
+      color: var(--sage-deep);
+      margin-bottom: 6px;
+    }
+
+    .card-body {
+      padding: 15px 16px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex: 1;
+    }
+
+    .meta-line {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11.5px;
+      font-weight: 700;
+    }
+    .meta-cat { color: var(--sage-deep); background: var(--sage-badge); padding: 2px 9px; border-radius: 999px; }
+    .meta-num { color: var(--ink-muted); }
+
+    .card-body h3 { font-size: 18px; font-weight: 800; line-height: 1.3; }
+    .card-body p { font-size: 13px; color: var(--ink-secondary); flex: 1; }
+
+    .card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 4px;
+    }
+
+    /* Cross-format showcase */
+    .showcase-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .format-card {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-soft);
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      box-shadow: 0 6px 18px rgba(42, 49, 45, 0.06);
+    }
+
+    .format-img {
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border-soft);
+      background: #faf6ee;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex: 1;
+    }
+    .format-img img { width: 100%; height: auto; display: block; }
+
+    .format-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .format-foot strong { font-size: 15px; }
+    .format-foot small { display: block; font-size: 12px; color: var(--ink-secondary); }
+
+    footer {
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      padding-top: 12px;
+      border-top: 1px solid #dfd8ca;
+    }
+    footer a { color: var(--sage-deep); text-decoration: none; font-weight: 700; }
+
+    @media (max-width: 860px) {
+      .hero-inner, .cards-grid, .showcase-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Hero -->
+    <header class="hero">
+      <div class="hero-inner">
+        <div>
+          <div class="pill-row">
+            <span class="pill">統一風格圖像產生 Agent</span>
+            <span class="pill warm">持續更新作品集</span>
+          </div>
+          <h1>教甄教育心理學<br />單張教學圖卡系列</h1>
+          <p class="hero-desc">
+            以固定視覺規範與專案專屬 Skill 產出：結合「清新教育講義風 HTML（含互動補充與圖表）」與「手繪視覺筆記風 300 DPI PNG」，橫跨 A4 學習圖卡、16:9 課程封面與 1:1 社群小海報。
+          </p>
+          <div class="hero-links">
+            <a class="btn primary" href="https://github.com/lyc482888-sketch/edu-study-cards" target="_blank" rel="noopener">GitHub 專案原始碼</a>
+            <a class="btn" href="https://github.com/lyc482888-sketch/edu-study-cards/blob/main/AGENTS.md" target="_blank" rel="noopener">專案指示 (AGENTS.md)</a>
+            <a class="btn warm" href="https://github.com/lyc482888-sketch/edu-study-cards/blob/main/docs/png-style.md" target="_blank" rel="noopener">PNG 風格規範</a>
+          </div>
+        </div>
+        <a class="cover-preview" href="./png/series-cover-16x9.png" target="_blank" title="點選檢視 16:9 高解析原圖">
+          <img src="./png/series-cover-16x9.png" alt="教甄教育心理學手繪視覺筆記系列封面" />
+        </a>
+      </div>
+    </header>
+
+    <!-- 單頁教學圖卡列表 -->
+    <section>
+      <div class="sec-head">
+        <h2>A4 單頁教學圖卡（HTML 互動講義 ＋ PNG 手繪筆記）</h2>
+        <span>點擊可開啟完整互動網頁或下載 300 DPI A4 圖檔</span>
+      </div>
+      <div class="cards-grid">
+        <!-- Card 001 -->
+        <article class="study-card">
+          <a class="thumb-wrap" href="./png/001-classical-vs-operant-conditioning.png" target="_blank">
+            <img src="./png/001-classical-vs-operant-conditioning.png" alt="001 古典制約 vs 操作制約" />
+          </a>
+          <div class="card-body">
+            <div class="meta-line">
+              <span class="meta-cat">行為主義</span>
+              <span class="meta-num">CARD #001</span>
+            </div>
+            <h3>古典制約 vs. 操作制約</h3>
+            <p>巴夫洛夫 S→R 與史金納 R→S 核心對照、五大共通現象、時間配對軸線與增強時制曲線。</p>
+            <div class="card-actions">
+              <a class="btn primary" href="./html/001-classical-vs-operant-conditioning.html" target="_blank">互動 HTML</a>
+              <a class="btn warm" href="./png/001-classical-vs-operant-conditioning.png" target="_blank">A4 PNG</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 002 -->
+        <article class="study-card">
+          <a class="thumb-wrap" href="./png/002-piaget-vs-vygotsky.png" target="_blank">
+            <img src="./png/002-piaget-vs-vygotsky.png" alt="002 皮亞傑 vs 維高斯基" />
+          </a>
+          <div class="card-body">
+            <div class="meta-line">
+              <span class="meta-cat">認知發展</span>
+              <span class="meta-num">CARD #002</span>
+            </div>
+            <h3>皮亞傑 vs. 維高斯基</h3>
+            <p>小科學家認知平衡與文化小徒弟 ZPD 鷹架對照、四階段階梯圖與「自我中心語 vs. 私語」論戰。</p>
+            <div class="card-actions">
+              <a class="btn primary" href="./html/002-piaget-vs-vygotsky.html" target="_blank">互動 HTML</a>
+              <a class="btn warm" href="./png/002-piaget-vs-vygotsky.png" target="_blank">A4 PNG</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 003 -->
+        <article class="study-card">
+          <a class="thumb-wrap" href="./html/003-mastery-vs-performance-goals.html" target="_blank">
+            <div class="thumb-placeholder">
+              <strong>CARD #003 互動講義已上線</strong>
+              精熟目標 vs. 表現目標 × 內外動機<br />（A4 手繪 PNG 繪製中，可先點此開啟 HTML 講義）
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="meta-line">
+              <span class="meta-cat">學習動機</span>
+              <span class="meta-num">CARD #003</span>
+            </div>
+            <h3>精熟目標 vs. 表現目標</h3>
+            <p>成長心態與定型心態迴路、Elliot 2×2 成就目標、SDT 內化光譜與 Ames TARGET 六策略。</p>
+            <div class="card-actions">
+              <a class="btn primary" href="./html/003-mastery-vs-performance-goals.html" target="_blank">互動 HTML</a>
+              <a class="btn" href="https://github.com/lyc482888-sketch/edu-study-cards/blob/main/notes/003-mastery-vs-performance-goals.md" target="_blank" rel="noopener">Markdown 筆記</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 跨尺寸延伸作品 -->
+    <section>
+      <div class="sec-head">
+        <h2>跨尺寸與跨用途延伸作品（同一套視覺風格）</h2>
+        <span>16:9 橫式課程封面 ＋ 1:1 社群速查海報</span>
+      </div>
+      <div class="showcase-grid">
+        <article class="format-card">
+          <a class="format-img" href="./png/series-cover-16x9.png" target="_blank">
+            <img src="./png/series-cover-16x9.png" alt="16:9 橫式課程封面" />
+          </a>
+          <div class="format-foot">
+            <div>
+              <strong>16:9 橫式系列封面（2560 × 1440 px）</strong>
+              <small>適用於簡報首頁、線上課程縮圖與 GitHub 專案主視覺</small>
+            </div>
+            <a class="btn warm" href="./png/series-cover-16x9.png" target="_blank">檢視原圖</a>
+          </div>
+        </article>
+
+        <article class="format-card">
+          <a class="format-img" href="./png/social-poster-1x1.png" target="_blank">
+            <img src="./png/social-poster-1x1.png" alt="1:1 正方形社群海報" />
+          </a>
+          <div class="format-foot">
+            <div>
+              <strong>1:1 社群速查小海報（2160 × 2160 px）</strong>
+              <small>適用於 IG / Threads 貼文分享與考前 10 秒防雷複習</small>
+            </div>
+            <a class="btn warm" href="./png/social-poster-1x1.png" target="_blank">檢視原圖</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      單張教學圖卡專案 · 建置於 <a href="https://github.com/lyc482888-sketch/edu-study-cards" target="_blank" rel="noopener">GitHub (lyc482888-sketch/edu-study-cards)</a>
+    </footer>
+  </div>
+</body>
+</html>
