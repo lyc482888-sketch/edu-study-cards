@@ -174,6 +174,8 @@
       align-items: center;
       justify-content: center;
       position: relative;
+      text-decoration: none;
+      color: inherit;
     }
 
     .thumb-wrap img {
@@ -184,17 +186,89 @@
     }
     .thumb-wrap:hover img { transform: scale(1.02); }
 
-    .thumb-placeholder {
-      padding: 24px;
-      text-align: center;
-      color: var(--ink-secondary);
-      font-size: 13.5px;
+    .html-preview-poster {
+      width: 100%;
+      height: 100%;
+      background-color: #faf6ee;
+      background-image: radial-gradient(#d8cfbf 1.2px, transparent 1.2px);
+      background-size: 20px 20px;
+      padding: 20px 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
     }
-    .thumb-placeholder strong {
-      display: block;
-      font-size: 16px;
-      color: var(--sage-deep);
-      margin-bottom: 6px;
+    .html-preview-poster::before {
+      content: "";
+      position: absolute;
+      inset: 10px;
+      border: 2px dashed #d3c6b2;
+      border-radius: 14px;
+      pointer-events: none;
+    }
+    .hp-top {
+      display: flex;
+      justify-content: center;
+      gap: 6px;
+      position: relative;
+      z-index: 1;
+    }
+    .hp-badge {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: #ece3cf;
+      color: #5b4d37;
+      border: 1.5px solid #cbbca0;
+    }
+    .hp-center {
+      text-align: center;
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: center;
+    }
+    .hp-title {
+      font-family: "Noto Serif TC", serif;
+      font-size: 23px;
+      font-weight: 900;
+      line-height: 1.3;
+    }
+    .hp-sage { color: var(--sage-deep); background: linear-gradient(180deg, transparent 55%, #cce5d8 55%); padding: 0 4px; }
+    .hp-warm { color: var(--warm-deep); background: linear-gradient(180deg, transparent 55%, #fbd7c4 55%); padding: 0 4px; }
+    .hp-boxes {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 4px;
+    }
+    .hp-box {
+      background: rgba(255, 255, 255, 0.85);
+      border: 2px solid var(--sage-border);
+      border-radius: 10px;
+      padding: 10px 8px;
+      font-size: 11.5px;
+      color: var(--ink-secondary);
+      line-height: 1.4;
+    }
+    .hp-box.warm { border-color: var(--warm-border); }
+    .hp-box strong { display: block; font-size: 13px; margin-bottom: 3px; color: var(--sage-deep); }
+    .hp-box.warm strong { color: var(--warm-deep); }
+    .hp-cta {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      background: var(--honey-tint);
+      border: 1.5px solid var(--honey-border);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--honey-deep);
     }
 
     .card-body {
@@ -354,9 +428,28 @@
         <!-- Card 003 -->
         <article class="study-card">
           <a class="thumb-wrap" href="./html/003-mastery-vs-performance-goals.html" target="_blank">
-            <div class="thumb-placeholder">
-              <strong>CARD #003 互動講義已上線</strong>
-              精熟目標 vs. 表現目標 × 內外動機<br />（A4 手繪 PNG 繪製中，可先點此開啟 HTML 講義）
+            <div class="html-preview-poster">
+              <div class="hp-top">
+                <span class="hp-badge">教育心理學｜互動講義圖卡</span>
+              </div>
+              <div class="hp-center">
+                <div class="hp-title">
+                  <span class="hp-sage">精熟目標</span><br />
+                  <span style="font-size:13px;color:var(--ink-muted);font-family:'Noto Sans TC',sans-serif;">vs.</span><br />
+                  <span class="hp-warm">表現目標</span>
+                </div>
+                <div class="hp-boxes">
+                  <div class="hp-box">
+                    <strong>內在動機</strong>
+                    成長心態<br />跟自己比較
+                  </div>
+                  <div class="hp-box warm">
+                    <strong>外在動機</strong>
+                    定型心態<br />跟別人排名
+                  </div>
+                </div>
+              </div>
+              <div class="hp-cta">點此開啟完整 HTML 互動講義 ▸</div>
             </div>
           </a>
           <div class="card-body">
