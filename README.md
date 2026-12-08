@@ -16,13 +16,13 @@
 | :---: | :--- | :--- | :---: | :---: | :---: |
 | **001** | **古典制約 vs. 操作制約** | 行為主義 | [Markdown](./notes/001-classical-vs-operant-conditioning.md) | [線上講義](./html/001-classical-vs-operant-conditioning.html) | [A4 300 DPI PNG](./png/001-classical-vs-operant-conditioning.png) |
 | **002** | **皮亞傑 vs. 維高斯基** | 認知發展 | [Markdown](./notes/002-piaget-vs-vygotsky.md) | [線上講義](./html/002-piaget-vs-vygotsky.html) | [A4 300 DPI PNG](./png/002-piaget-vs-vygotsky.png) |
-| **003** | **精熟目標 vs. 表現目標** | 學習動機 | [Markdown](./notes/003-mastery-vs-performance-goals.md) | [線上講義](./html/003-mastery-vs-performance-goals.html) | *（待補齊 PNG）* |
+| **003** | **精熟目標 vs. 表現目標** | 學習動機 | [Markdown](./notes/003-mastery-vs-performance-goals.md) | [線上講義](./html/003-mastery-vs-performance-goals.html) | [A4 300 DPI PNG](./png/003-mastery-vs-performance-goals.png) |
 
 ### 二、跨用途與跨尺寸統一風格作品展示
 
-| A4 直式學習圖卡 #001（2480×3508） | A4 直式學習圖卡 #002（2480×3508） |
-| :---: | :---: |
-| [<img src="./png/001-classical-vs-operant-conditioning.png" width="360" alt="001 古典制約 vs 操作制約" />](./png/001-classical-vs-operant-conditioning.png) | [<img src="./png/002-piaget-vs-vygotsky.png" width="360" alt="002 皮亞傑 vs 維高斯基" />](./png/002-piaget-vs-vygotsky.png) |
+| A4 直式學習圖卡 #001（2480×3508） | A4 直式學習圖卡 #002（2480×3508） | A4 直式學習圖卡 #003（2480×3508） |
+| :---: | :---: | :---: |
+| [<img src="./png/001-classical-vs-operant-conditioning.png" width="280" alt="001 古典制約 vs 操作制約" />](./png/001-classical-vs-operant-conditioning.png) | [<img src="./png/002-piaget-vs-vygotsky.png" width="280" alt="002 皮亞傑 vs 維高斯基" />](./png/002-piaget-vs-vygotsky.png) | [<img src="./png/003-mastery-vs-performance-goals.png" width="280" alt="003 精熟目標 vs 表現目標" />](./png/003-mastery-vs-performance-goals.png) |
 
 | 16:9 橫式課程／簡報系列封面（2560×1440） | 1:1 正方形社群速查小海報（2160×2160） |
 | :---: | :---: |
